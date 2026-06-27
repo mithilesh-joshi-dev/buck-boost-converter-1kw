@@ -1,0 +1,15 @@
+# Firmware build artifacts
+firmware/build/obj/
+firmware/build/*.elf
+firmware/build/*.bin
+firmware/build/*.hex
+firmware/build/*.map
+
+# Host test binaries
+firmware/test/test_control
+
+# Editor / OS
+.DS_Store
+*.swp
+.vscode/
+.idea/
